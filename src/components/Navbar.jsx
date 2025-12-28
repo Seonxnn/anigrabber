@@ -89,7 +89,7 @@ export default function Navbar({ genres = [] }) {
         <div className="flex h-16 items-center justify-between gap-4">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <h1 className="text-xl font-bold">KaelNime</h1>
+            <h1 className="text-xl font-bold">AniStream</h1>
           </Link>
 
           {/* Desktop Navigation */}
