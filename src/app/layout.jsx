@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "KaelNime - Anime Streaming",
-  description: "Stream your favorite anime in high quality",
+  title: "Anistream - Nonton Anime Sub INdo",
+  description: "Nonton Anime Subtitle INodnesia Gratis",
 };
 
 export default async function RootLayout({ children }) {
